@@ -44,6 +44,7 @@
 | [0231-power-of-two](https://github.com/AKHIL30622/Leetcode/tree/master/0231-power-of-two) |
 | [0415-add-strings](https://github.com/AKHIL30622/Leetcode/tree/master/0415-add-strings) |
 | [3360-stone-removal-game](https://github.com/AKHIL30622/Leetcode/tree/master/3360-stone-removal-game) |
+| [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/AKHIL30622/Leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Simulation
 |  |
 | ------- |
@@ -79,6 +80,7 @@
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AKHIL30622/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/AKHIL30622/Leetcode/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/AKHIL30622/Leetcode/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
+| [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/AKHIL30622/Leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Hash Table
 |  |
 | ------- |
