@@ -22,6 +22,7 @@
 | [1021-remove-outermost-parentheses](https://github.com/AKHIL30622/Leetcode/tree/master/1021-remove-outermost-parentheses) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/AKHIL30622/Leetcode/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/AKHIL30622/Leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [2515-shortest-distance-to-target-string-in-a-circular-array](https://github.com/AKHIL30622/Leetcode/tree/master/2515-shortest-distance-to-target-string-in-a-circular-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/AKHIL30622/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## String Matching
 |  |
@@ -86,6 +87,7 @@
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AKHIL30622/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/AKHIL30622/Leetcode/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/AKHIL30622/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2515-shortest-distance-to-target-string-in-a-circular-array](https://github.com/AKHIL30622/Leetcode/tree/master/2515-shortest-distance-to-target-string-in-a-circular-array) |
 | [2574-left-and-right-sum-differences](https://github.com/AKHIL30622/Leetcode/tree/master/2574-left-and-right-sum-differences) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/AKHIL30622/Leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/AKHIL30622/Leetcode/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
