@@ -57,6 +57,7 @@
 | ------- |
 | [0415-add-strings](https://github.com/AKHIL30622/Leetcode/tree/master/0415-add-strings) |
 | [0657-robot-return-to-origin](https://github.com/AKHIL30622/Leetcode/tree/master/0657-robot-return-to-origin) |
+| [2295-replace-elements-in-an-array](https://github.com/AKHIL30622/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/AKHIL30622/Leetcode/tree/master/3360-stone-removal-game) |
 ## Divide and Conquer
 |  |
@@ -88,6 +89,7 @@
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AKHIL30622/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/AKHIL30622/Leetcode/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/AKHIL30622/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2295-replace-elements-in-an-array](https://github.com/AKHIL30622/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2515-shortest-distance-to-target-string-in-a-circular-array](https://github.com/AKHIL30622/Leetcode/tree/master/2515-shortest-distance-to-target-string-in-a-circular-array) |
 | [2574-left-and-right-sum-differences](https://github.com/AKHIL30622/Leetcode/tree/master/2574-left-and-right-sum-differences) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/AKHIL30622/Leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -105,6 +107,7 @@
 | [0217-contains-duplicate](https://github.com/AKHIL30622/Leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/AKHIL30622/Leetcode/tree/master/0242-valid-anagram) |
 | [0347-top-k-frequent-elements](https://github.com/AKHIL30622/Leetcode/tree/master/0347-top-k-frequent-elements) |
+| [2295-replace-elements-in-an-array](https://github.com/AKHIL30622/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [3740-minimum-distance-between-three-equal-elements-i](https://github.com/AKHIL30622/Leetcode/tree/master/3740-minimum-distance-between-three-equal-elements-i) |
 ## Sorting
 |  |
