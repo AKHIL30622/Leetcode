@@ -93,6 +93,7 @@
 | [2515-shortest-distance-to-target-string-in-a-circular-array](https://github.com/AKHIL30622/Leetcode/tree/master/2515-shortest-distance-to-target-string-in-a-circular-array) |
 | [2574-left-and-right-sum-differences](https://github.com/AKHIL30622/Leetcode/tree/master/2574-left-and-right-sum-differences) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/AKHIL30622/Leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
+| [3000-maximum-area-of-longest-diagonal-rectangle](https://github.com/AKHIL30622/Leetcode/tree/master/3000-maximum-area-of-longest-diagonal-rectangle) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/AKHIL30622/Leetcode/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/AKHIL30622/Leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3740-minimum-distance-between-three-equal-elements-i](https://github.com/AKHIL30622/Leetcode/tree/master/3740-minimum-distance-between-three-equal-elements-i) |
