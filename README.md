@@ -50,6 +50,7 @@
 | [0231-power-of-two](https://github.com/AKHIL30622/Leetcode/tree/master/0231-power-of-two) |
 | [0415-add-strings](https://github.com/AKHIL30622/Leetcode/tree/master/0415-add-strings) |
 | [1716-calculate-money-in-leetcode-bank](https://github.com/AKHIL30622/Leetcode/tree/master/1716-calculate-money-in-leetcode-bank) |
+| [3222-find-the-winning-player-in-coin-game](https://github.com/AKHIL30622/Leetcode/tree/master/3222-find-the-winning-player-in-coin-game) |
 | [3360-stone-removal-game](https://github.com/AKHIL30622/Leetcode/tree/master/3360-stone-removal-game) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/AKHIL30622/Leetcode/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3870-count-commas-in-range](https://github.com/AKHIL30622/Leetcode/tree/master/3870-count-commas-in-range) |
@@ -60,6 +61,7 @@
 | [0415-add-strings](https://github.com/AKHIL30622/Leetcode/tree/master/0415-add-strings) |
 | [0657-robot-return-to-origin](https://github.com/AKHIL30622/Leetcode/tree/master/0657-robot-return-to-origin) |
 | [2295-replace-elements-in-an-array](https://github.com/AKHIL30622/Leetcode/tree/master/2295-replace-elements-in-an-array) |
+| [3222-find-the-winning-player-in-coin-game](https://github.com/AKHIL30622/Leetcode/tree/master/3222-find-the-winning-player-in-coin-game) |
 | [3360-stone-removal-game](https://github.com/AKHIL30622/Leetcode/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/AKHIL30622/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Divide and Conquer
@@ -174,4 +176,8 @@
 |  |
 | ------- |
 | [1021-remove-outermost-parentheses](https://github.com/AKHIL30622/Leetcode/tree/master/1021-remove-outermost-parentheses) |
+## Game Theory
+|  |
+| ------- |
+| [3222-find-the-winning-player-in-coin-game](https://github.com/AKHIL30622/Leetcode/tree/master/3222-find-the-winning-player-in-coin-game) |
 <!---LeetCode Topics End-->
