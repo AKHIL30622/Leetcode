@@ -24,6 +24,7 @@
 | [1844-replace-all-digits-with-characters](https://github.com/AKHIL30622/Leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/AKHIL30622/Leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2515-shortest-distance-to-target-string-in-a-circular-array](https://github.com/AKHIL30622/Leetcode/tree/master/2515-shortest-distance-to-target-string-in-a-circular-array) |
+| [3019-number-of-changing-keys](https://github.com/AKHIL30622/Leetcode/tree/master/3019-number-of-changing-keys) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/AKHIL30622/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/AKHIL30622/Leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## String Matching
