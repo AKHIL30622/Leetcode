@@ -79,6 +79,7 @@
 | [0190-reverse-bits](https://github.com/AKHIL30622/Leetcode/tree/master/0190-reverse-bits) |
 | [0231-power-of-two](https://github.com/AKHIL30622/Leetcode/tree/master/0231-power-of-two) |
 | [1009-complement-of-base-10-integer](https://github.com/AKHIL30622/Leetcode/tree/master/1009-complement-of-base-10-integer) |
+| [2683-neighboring-bitwise-xor](https://github.com/AKHIL30622/Leetcode/tree/master/2683-neighboring-bitwise-xor) |
 ## Recursion
 |  |
 | ------- |
@@ -103,6 +104,7 @@
 | [2295-replace-elements-in-an-array](https://github.com/AKHIL30622/Leetcode/tree/master/2295-replace-elements-in-an-array) |
 | [2515-shortest-distance-to-target-string-in-a-circular-array](https://github.com/AKHIL30622/Leetcode/tree/master/2515-shortest-distance-to-target-string-in-a-circular-array) |
 | [2574-left-and-right-sum-differences](https://github.com/AKHIL30622/Leetcode/tree/master/2574-left-and-right-sum-differences) |
+| [2683-neighboring-bitwise-xor](https://github.com/AKHIL30622/Leetcode/tree/master/2683-neighboring-bitwise-xor) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/AKHIL30622/Leetcode/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3000-maximum-area-of-longest-diagonal-rectangle](https://github.com/AKHIL30622/Leetcode/tree/master/3000-maximum-area-of-longest-diagonal-rectangle) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/AKHIL30622/Leetcode/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
