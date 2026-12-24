@@ -51,6 +51,7 @@
 | [0007-reverse-integer](https://github.com/AKHIL30622/Leetcode/tree/master/0007-reverse-integer) |
 | [0066-plus-one](https://github.com/AKHIL30622/Leetcode/tree/master/0066-plus-one) |
 | [0231-power-of-two](https://github.com/AKHIL30622/Leetcode/tree/master/0231-power-of-two) |
+| [0292-nim-game](https://github.com/AKHIL30622/Leetcode/tree/master/0292-nim-game) |
 | [0415-add-strings](https://github.com/AKHIL30622/Leetcode/tree/master/0415-add-strings) |
 | [1716-calculate-money-in-leetcode-bank](https://github.com/AKHIL30622/Leetcode/tree/master/1716-calculate-money-in-leetcode-bank) |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/AKHIL30622/Leetcode/tree/master/3222-find-the-winning-player-in-coin-game) |
@@ -189,9 +190,26 @@
 ## Game Theory
 |  |
 | ------- |
+| [0292-nim-game](https://github.com/AKHIL30622/Leetcode/tree/master/0292-nim-game) |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/AKHIL30622/Leetcode/tree/master/3222-find-the-winning-player-in-coin-game) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/AKHIL30622/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/AKHIL30622/Leetcode/tree/master/0292-nim-game) |
+## Minimax
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/AKHIL30622/Leetcode/tree/master/0292-nim-game) |
+## Nim Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/AKHIL30622/Leetcode/tree/master/0292-nim-game) |
+## Impartial Game
+|  |
+| ------- |
+| [0292-nim-game](https://github.com/AKHIL30622/Leetcode/tree/master/0292-nim-game) |
 <!---LeetCode Topics End-->
