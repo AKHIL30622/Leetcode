@@ -54,6 +54,7 @@
 | [0292-nim-game](https://github.com/AKHIL30622/Leetcode/tree/master/0292-nim-game) |
 | [0415-add-strings](https://github.com/AKHIL30622/Leetcode/tree/master/0415-add-strings) |
 | [1716-calculate-money-in-leetcode-bank](https://github.com/AKHIL30622/Leetcode/tree/master/1716-calculate-money-in-leetcode-bank) |
+| [3099-harshad-number](https://github.com/AKHIL30622/Leetcode/tree/master/3099-harshad-number) |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/AKHIL30622/Leetcode/tree/master/3222-find-the-winning-player-in-coin-game) |
 | [3360-stone-removal-game](https://github.com/AKHIL30622/Leetcode/tree/master/3360-stone-removal-game) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/AKHIL30622/Leetcode/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
