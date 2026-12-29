@@ -5,14 +5,13 @@ class Solution {
     }
     char a[]=s.toCharArray();
     char b[]=t.toCharArray();
-
     Arrays.sort(a);
     Arrays.sort(b);
     if(Arrays.equals(a,b)){
         return true;
     }
     return false;
-    
+
     }
     
         
