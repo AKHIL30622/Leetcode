@@ -6,6 +6,7 @@
 | ------- |
 | [0015-3sum](https://github.com/AKHIL30622/Leetcode/tree/master/0015-3sum) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/AKHIL30622/Leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0287-find-the-duplicate-number](https://github.com/AKHIL30622/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0392-is-subsequence](https://github.com/AKHIL30622/Leetcode/tree/master/0392-is-subsequence) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AKHIL30622/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/AKHIL30622/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -85,6 +86,7 @@
 | ------- |
 | [0190-reverse-bits](https://github.com/AKHIL30622/Leetcode/tree/master/0190-reverse-bits) |
 | [0231-power-of-two](https://github.com/AKHIL30622/Leetcode/tree/master/0231-power-of-two) |
+| [0287-find-the-duplicate-number](https://github.com/AKHIL30622/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [1009-complement-of-base-10-integer](https://github.com/AKHIL30622/Leetcode/tree/master/1009-complement-of-base-10-integer) |
 | [2683-neighboring-bitwise-xor](https://github.com/AKHIL30622/Leetcode/tree/master/2683-neighboring-bitwise-xor) |
 ## Recursion
@@ -102,6 +104,7 @@
 | [0128-longest-consecutive-sequence](https://github.com/AKHIL30622/Leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0217-contains-duplicate](https://github.com/AKHIL30622/Leetcode/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/AKHIL30622/Leetcode/tree/master/0238-product-of-array-except-self) |
+| [0287-find-the-duplicate-number](https://github.com/AKHIL30622/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0347-top-k-frequent-elements](https://github.com/AKHIL30622/Leetcode/tree/master/0347-top-k-frequent-elements) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AKHIL30622/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/AKHIL30622/Leetcode/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
@@ -180,6 +183,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0287-find-the-duplicate-number](https://github.com/AKHIL30622/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/AKHIL30622/Leetcode/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/AKHIL30622/Leetcode/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Enumeration
@@ -225,4 +229,12 @@
 |  |
 | ------- |
 | [1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n](https://github.com/AKHIL30622/Leetcode/tree/master/1415-the-k-th-lexicographical-string-of-all-happy-strings-of-length-n) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/AKHIL30622/Leetcode/tree/master/0287-find-the-duplicate-number) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/AKHIL30622/Leetcode/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
